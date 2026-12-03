@@ -126,7 +126,7 @@ async def load_mcp_tools_managed(agent_dir: Path) -> list[Any]:
     config = load_mcp_config(agent_dir)
     if not config.servers:
         return []
-    client = MultiServerMCPClient(cast("dict[str, Connection]", config.servers))
+    client = MultiServerMCPClient(cast(dict[str, Connection], config.servers))
     return _filter_tools(await client.get_tools(), config)
 
 
@@ -134,5 +134,5 @@ async def load_mcp_tools_for_servers(servers: dict[str, dict[str, Any]]) -> list
     """Load MCP tools from a pre-built server config dict (used by subagents)."""
     if not servers:
         return []
-    client = MultiServerMCPClient(cast("dict[str, Connection]", servers))
+    client = MultiServerMCPClient(cast(dict[str, Connection], servers))
     return list(await client.get_tools())
