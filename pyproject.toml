@@ -11,7 +11,7 @@ requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Cud contributors" }]
 dependencies = [
-  "deepagents>=0.7.38",
+  "deepagents>=0.7.43",
   "discord.py>=2.7.1",
   "langchain>=1.5.0",
   "langchain-core>=1.8.1",
