@@ -13,7 +13,7 @@ authors = [{ name = "Cud contributors" }]
 dependencies = [
   "deepagents>=0.7.49",
   "discord.py>=2.7.1",
-  "langchain>=1.5.2",
+  "langchain>=1.6.0",
   "langchain-core>=1.9.4",
   "langchain-mcp-adapters>=0.3.2",
   "langchain-ollama>=1.2.0",
